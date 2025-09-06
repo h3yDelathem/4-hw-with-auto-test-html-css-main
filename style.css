@@ -210,28 +210,35 @@ footer {
 /* Стили для адаптива под планшеты */
 @media screen and (max-width: 1200px) {
     .main-section {
+        min-height: 100vh;
         /* 📍 Свойства для установки минимальной высоты секции по размеру контента и нижнего внутреннего отступа */
     }
 
     .main-section .wrapper {
+        flex-direction: column-reverse;
         /* 📍 Свойства для расположения элементов и отступа между ними */
     }
 
     .main-image {
+        max-width: 100%;
         /* 📍 Максимальная ширина для главного изображения в % */
     }
 
     .text-wrapper {
+        max-width: 560px;
         /* 📍 Максимальная ширина для блока с текстом */
     }
 
     .about-section {
+        margin : 60px 0 100px;
     /* 📍 Внутренний отступ сверху и снизу */
     }
 }
 
 @media screen and (max-width: 768px) {
     .info-wrapper {
+        flex-direction: column;
+        margin: 60px 0;
         /* 📍 Свойства для расположения 2-x списков и отступа между ними */
     }
 }
