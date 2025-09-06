@@ -233,7 +233,7 @@ footer {
     }
 
     .text-wrapper {
-        max-width: 100%;
+        max-width: 560px;
         /* 📍 Максимальная ширина для блока с текстом */
     }
 
@@ -254,19 +254,23 @@ footer {
 /* Стили для адаптива под мобильные устройства */
 @media screen and (max-width: 576px) {
     .main-section {
+        padding: 60px 0;
         /* 📍 Внутренние отступы сверху и снизу */
     }
 
     .main-section .wrapper {
+        gap: 40px;
         /* 📍 Отступ между изображением и блоком с текстом */
     }
 
     .main-title {
+        font-size: 36px;
         /* 📍 Размер шрифта */
     }
 
     .about-section .wrapper,
     .info-wrapper {
+        gap: 50px;
         /* 📍 Отступ между изображением и блоком с текстом */
     }
 }
